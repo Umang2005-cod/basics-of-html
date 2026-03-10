@@ -1,0 +1,34 @@
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">
+        This is a paragraph.
+    </p>
+    <h1 id="heading1">
+        This is a heading.
+    </h1>
+    <button id="box">
+        Click.
+    </button>
+</body>
+<script>
+    const heading=document.getElementById("heading1");
+    // console.log(heading);
+    heading.innerText="This is a new heading.";
+    heading.style.color="red";
+    const para=document.getElementById("para");
+    para.innerText="This is a new paragraph.";
+    para.style.color="green";
+    const button=document.getElementById("box");
+    button.addEventListener("click", function(){
+        button.innerText="Please wait...";
+        button.style.color="blue";
+        document.body.style.backgroundColor="black";
+        heading.style.color="white";
+        para.style.color="white";
+    })
+</script>
+</html>
